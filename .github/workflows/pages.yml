@@ -25,7 +25,6 @@ jobs:
           mkdir -p _site/site3
           cp -r Site4/. _site/
           cp -r site3/site/. _site/site3/
-          cp -r playables/. _site/
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
